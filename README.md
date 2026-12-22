@@ -5,6 +5,8 @@ A single-file, no-build web app to track a smoke-free streak. Open `index.html` 
 ## Views
 The time you stopped smoking (date, time and UTC offset) is shown at the very top on every tab; tap it to change it.
 
+Pull down at the top of the page and release to reload the app (pull to refresh).
+
 Total and Each day show **"One cigarette would erase"** under the timer (the Now dashboard has its own version): hours smoke-free, cigarettes not smoked, money saved, cravings beaten and every health benefit unlocked so far as a badge (e.g. "Lungs start to heal", "Breathing easier"), plus the next locked ones with a countdown — loss aversion on purpose.
 
 - **Now** (default) – dashboard: full-width day card with progress through the current 24h day; three small phase widgets (Morning 07–12, Afternoon 12–17, Evening 17–22) with the current one highlighted (100% at night); progress to the next health benefit; "One cigarette would erase" with every benefit reached and the next goals; 3-, 7-, 30- and 90-day goal cards; next achievements; daily affirmations; sticky "I beat a craving" button.
